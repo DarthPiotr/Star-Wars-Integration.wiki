@@ -16,7 +16,7 @@ Inspired by [Catalyst: A Rogue One Novel](https://en.wikipedia.org/wiki/Catalyst
 ## Contents
 
 * Blocks
-    * Kyber Generator
+    * [Kyber Generator](https://github.com/DarthPiotr/Star-Wars-Integration/wiki/Kyber-Generator)
     * Kyber Holder
     * Compressed Titanium
     * Compressed Chromium
