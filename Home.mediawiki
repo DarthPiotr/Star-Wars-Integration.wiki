@@ -1,0 +1,27 @@
+# Welcome to the Star Wars Integration wiki!
+
+You'll find info about Star Wars Integration here!
+
+## Basic info
+
+Required Minecraft Version: 1.7.10
+
+This mod connects [Parzi's Star Wars Mod](http://parzivail.com/mods/tswm/) and [Industrial Craft 2](wiki.industrial-craft.net)
+
+Adds mainly new power source that uses Kyber Crystals to provide endless Energy.
+
+## Contents
+
+* Blocks
+** Kyber Generator
+** Kyber Holder
+** Compressed Titanium
+** Compressed Chromium
+
+* Items
+* * Lightsaber Crystal Blend
+* * Kyber Place
+* * Generator Plate
+* * Generator Core
+* * Generator Circuit
+
