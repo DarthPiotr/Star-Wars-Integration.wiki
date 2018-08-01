@@ -6,7 +6,7 @@ You'll find info about Star Wars Integration here!
 
 Required Minecraft Version: 1.7.10
 
-This mod connects [Parzi's Star Wars Mod](http://parzivail.com/mods/tswm/) and [Industrial Craft 2](wiki.industrial-craft.net)
+This mod connects [Parzi's Star Wars Mod](http://parzivail.com/mods/tswm/) and [Industrial Craft 2](wiki.industrial-craft.net) and requires them to work properly.
 
 This mod adds new ic2 energy source that provides endless energy from Kyber Crystals.
 Moreover now you can craft kyber crystals and find them with OD or OV Scanner from ic2! (or disable these options in config)
